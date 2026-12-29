@@ -62,7 +62,7 @@ archive_original/、dist/、build_report.json がGitのステージング一覧�
 
 ```bash
 git commit -m "Migrate REDS SSI website to GitHub Pages"
-git remote add origin https://github.com/USERNAME/reds.git
+git remote add origin https://github.com/iakaiPLTOP/reds.git
 git push -u origin main
 ```
 
