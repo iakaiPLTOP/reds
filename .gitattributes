@@ -1,0 +1,7 @@
+# Keep original source bytes and line endings when committing from Windows.
+src/** -text
+# Scripts/config always LF.
+*.py text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.md text eol=lf

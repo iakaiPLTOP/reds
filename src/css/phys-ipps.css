@@ -1,0 +1,521 @@
+BODY {
+	color:#000000;
+	background-color:#D0FFD0;
+	margin:0px 0px 0px 0px;
+}
+IMG {
+	border:none;
+	vertical-align:middle;
+}
+HR {
+	border:solid 1px #A0A0A0;
+	color:#E0E0E0;
+	padding: 0px 0px 0px 0px;
+	margin:5px 2px 5px 2px;
+	height:1px;
+	clear:both;
+}
+TD {color:#000000;line-height:15px}
+A {
+	color:#0707A0;
+	text-decoration:none
+}
+A:hover {
+	color:#0000FF;
+	background-Color:#C0FFC0
+}
+p {font-size:14px;color:#000000;;line-height:15px}
+p.small{font-size:12px;line-height:12px}
+
+TABLE.FrameMain {
+	border:solid 3px #B0FFB0;
+	border-collapse: collapse;
+	background-color:#FFFFFF;
+	padding: 0px 0px 0px 0px;
+	margin:0px 0px 0px 0px;
+	width:962px;
+}
+TD.FrameMain {
+	text-align:left;
+	vertical-align:top;
+}
+TABLE.FrameHeaderBanner {
+	border:none;
+	border-collapse: collapse;
+	margin:0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	width:960px;
+}
+TD.KUMAbanner{
+	text-align:left;
+	vertical-align:bottom;
+	height:30px;
+	font-size:10px;
+}
+TD.LABObanner{
+	text-align:left;
+	vertical-align:middle;
+	height:40px;
+	font-size:10px;
+}
+TD.Counter{
+	text-align:right;
+	vertical-align:bottom;
+	height:22px;
+	font-size:10px;
+}
+TD.DateEngJpn{
+	vertical-align:middle;
+	background-color:#E0E0E0;
+	height:26px;
+	font-size:10px;
+	color:#4C4C4C;
+}
+TD.KUMACascadeLink{
+	text-align:left;
+	vertical-align:middle;
+	background-color:#FFFFFF;
+	height:22px;
+	font-size:12px;
+	color:#000000;
+}
+TD.Address{
+	text-align:left;
+	vertical-align:middle;
+	background-color:#E0E0E0;
+	height:40px;
+	font-size:10px;
+	color:#4C4C4C;
+}
+TD.Copyright{
+	text-align:center;
+	vertical-align:middle;
+	background-color:#B0FFB0;
+	height:22px;
+	font-size:10px;
+	color:#0066CC;
+}
+/**************************************/
+/** ColLeftMenu ***********************/
+/**************************************/
+TD.ColLeftMenu{
+	text-align:left;
+	vertical-align:top;
+	background-color:#FFFFFF;
+	width:200px;
+	font-size:10px;
+	line-height:12px;
+	color:#000000;
+	padding: 5px 5px 5px 5px;
+}
+/**************************************/
+/** ColRight **************************/
+/**************************************/
+TD.ColRightBody{
+	text-align:left;
+	vertical-align:top;
+	background-color:#FFFFFF;
+/*	width:750px; */
+	font-size:14px;
+	line-height:18px;
+	color:#000000;
+	padding: 5px 5px 5px 5px;
+}
+/**************************************/
+/** RightBody *************************/
+/**************************************/
+P.RightBody {
+	font-size:14px;
+	line-height:22px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 4px 2px 6px 2px;
+	text-align:left;
+	margin:6px 2px 6px 2px;
+}
+UL.RightBody {
+	font-size:14px;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 4px 0px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+OL.RightBody {
+	font-size:14px;
+	line-height:22px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 4px 2px 6px 2px;
+	text-align:left;
+	margin:6px 2px 6px 2px;
+}
+P.RightBodyCentered {
+	font-size:14px;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 4px 2px 6px 2px;
+	text-align:center;
+	margin:6px 2px 6px 2px;
+}
+/**************************************/
+/** MenuList **************************/
+/**************************************/
+TABLE.MenuList {
+	font-size:16px;
+	line-height:18px;
+	border:none;
+	border-collapse: collapse;
+	margin:0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	width:138px;
+}
+TR.MenuList {
+	align:left;
+}
+TD.MenuListBullet {
+	font-size:16px;
+	line-height:18px;
+	text-align:left;
+	vertical-align:middle;
+	background-color:#FFFFFF;
+	width:5px;
+	color:#000000;
+	padding: 0px 0px 0px 0px;
+}
+TD.MenuListBulletSelected {
+	font-size:16px;
+	line-height:18px;
+	text-align:left;
+	vertical-align:middle;
+	background-color:#0F496C;
+	width:5px;
+	color:#000000;
+	padding: 0px 0px 0px 0px;
+}
+TD.MenuListItem {
+	font-size:16px;
+	line-height:18px;
+	text-align:left;
+	vertical-align:middle;
+	background-color:#FFFFFF;
+	width:130px;
+	color:#000000;
+	padding: 0px 0px 0px 0px;
+}
+TD.MenuListItemSelected {
+	font-size:16px;
+	font-weight:bold;
+	line-height:18px;
+	text-align:left;
+	vertical-align:middle;
+	background-color:#FFFFFF;
+	width:130px;
+	color:#000000;
+	padding: 0px 0px 0px 0px;
+}
+TD.MenuListItem:hover {
+	background-Color:#C0FFC0;
+}
+TD.MenuListItemSelected:hover {
+	background-Color:#C0FFC0;
+}
+/**************************************/
+/** SubMenuList ***********************/
+/**************************************/
+TR.SubMenuList {
+	align:left;
+}
+TD.SubMenuListBullet {
+	font-size:14px;
+	line-height:16px;
+	text-align:left;
+	vertical-align:middle;
+	background-color:#FFFFFF;
+	width:5px;
+	color:#000000;
+	padding: 0px 0px 0px 0px;
+}
+TD.SubMenuListItem {
+	font-size:12px;
+	line-height:14px;
+	text-align:left;
+	vertical-align:middle;
+	background-color:#FFFFFF;
+	width:120px;
+	color:#000000;
+	padding: 0px 0px 0px 8px;
+}
+TD.SubMenuListItem:hover {
+	background-Color:#C0FFC0;
+}
+TD.SubMenuListItemYear {
+	font-size:12px;
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	line-height:14px;
+	text-align:left;
+	vertical-align:middle;
+	background-color:#FFFFFF;
+	width:120px;
+	color:#000000;
+	padding: 0px 0px 0px 8px;
+}
+
+/**************************************/
+/** ChapterTitle **********************/
+/**************************************/
+P.ChapterTitle {
+	font-size:16px;
+	font-weight:bold;
+	line-height:20px;
+	background-color:#FFFFFF;
+	border-top:solid 2px #A0A0A0;
+	border-left:solid 20px #A0FFA0;
+	border-bottom:solid 2px #A0A0A0;
+	border-right:solid 2px #A0A0A0;
+	padding: 4px 2px 6px 2px;
+	text-align:left;
+	margin:6px 2px 6px 2px;
+}
+/**************************************/
+/** SectionTitle **********************/
+/**************************************/
+P.SectionTitle {
+	font-size:14px;
+	font-weight:bold;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	border-left:solid 15px #A0FFA0;
+	border-bottom:solid 2px #A0A0A0;
+	padding: 4px 2px 6px 2px;
+	text-align:left;
+	margin:6px 2px 6px 2px;
+}
+/**************************************/
+/** Members ***************************/
+/**************************************/
+P.MembersName {
+	font-size:16px;
+	font-weight:bold;
+	line-height:20px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 4px 0px 4px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+P,UL,OL.MembersInfo {
+	font-size:14px;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 4px 0px 4px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+IMG.MembersPhoto {
+	border:none;
+	vertical-align:middle;
+	float:right;
+	margin:8px 8px 8px 8px;
+}
+IMG.FlushLeft {
+	border:none;
+	vertical-align:middle;
+	float:left;
+	margin:8px 8px 8px 8px;
+}
+IMG.FlushRight {
+	border:none;
+	vertical-align:middle;
+	float:right;
+	margin:8px 8px 8px 8px;
+}
+/**************************************/
+/** Papers List ***********************/
+/**************************************/
+P.IntConfHeader {
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	font-size:16px;
+	font-weight:bold;
+	line-height:20px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 4px 10px 4px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+UL.PaperList {
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	font-size:14px;
+	font-weight:bold;
+	font-style:normal;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 6px 4px 6px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+P.PaperListAuthor {
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	font-size:14px;
+	line-height:18px;
+	font-weight:normal;
+	font-style:italic;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 4px 0px 10px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+P.PaperListCite {
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	font-size:14px;
+	line-height:18px;
+	font-weight:normal;
+	font-style:normal;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 4px 10px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+/**************************************/
+/** Gakkais List ***********************/
+/**************************************/
+UL.GakkaiList {
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	font-size:14px;
+	font-weight:bold;
+	font-style:normal;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 6px 4px 6px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+P.GakkaiListAuthor {
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	font-size:14px;
+	line-height:18px;
+	font-weight:normal;
+	font-style:normal;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 4px 0px 10px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+P.GakkaiListGroup {
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	font-size:14px;
+	line-height:18px;
+	font-weight:normal;
+	font-style:normal;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 4px 10px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+/**************************************/
+/** Thesises List *********************/
+/**************************************/
+P.ThesisHeader {
+	font-size:16px;
+	font-weight:bold;
+	line-height:20px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 2px 0px 2px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+UL.ThesisList {
+	font-size:14px;
+	font-weight:bold;
+	font-style:normal;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 6px 4px 6px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+P.ThesisEngTitle {
+	font-family:"Times", "Minion Web", "Times New Roman",serif;
+	font-size:14px;
+	font-weight:bold;
+	font-style:normal;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 0px 0px 0px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+P.ThesisAuthor {
+	font-size:14px;
+	font-weight:normal;
+	font-style:normal;
+	line-height:18px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 0px 0px 8px 10px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+/**************************************/
+/** Links *****************************/
+/**************************************/
+UL.LinkList {
+	font-size:14px;
+	font-style:normal;
+	line-height:16px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 2px 2px 2px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+P.LinkSubList {
+	font-size:12px;
+	font-style:normal;
+	line-height:14px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 2px 2px 2px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+/**************************************/
+/** Activities ************************/
+/**************************************/
+UL.ActivitiesList {
+	font-size:14px;
+	font-style:normal;
+	line-height:22px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 2px 2px 2px 20px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}
+/**************************************/
+/** SimpleList ************************/
+/**************************************/
+OL,UL.SimpleList {
+	font-size:14px;
+	font-style:normal;
+	line-height:22px;
+	background-color:#FFFFFF;
+	border-top:none;
+	padding: 6px 6px 6px 28px;
+	text-align:left;
+	margin:0px 0px 0px 0px;
+}

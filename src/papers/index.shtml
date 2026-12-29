@@ -1,0 +1,329 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN">
+<html>
+<!-- HEAD ////////////////////// -->
+<head>
+<title>熊本大学 産業ナノマテリアル研究所 材料インフォマティクス</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<link rel="stylesheet" type="text/css" href="../css/phys-ipps.css">
+
+</head>
+
+<!--  Body{                        -->
+<body>
+<!--  Frame Main{                  -->
+<table class="FrameMain"><tbody>
+
+<!-- ///////////////////////////// -->
+<!-- // Frame Header ///////////// -->
+<!-- ///////////////////////////// -->
+<!--  Frame Header Banner{         -->
+<tr>
+<td colspan="2">
+    <table class="FrameHeaderBanner" background="../img/EXCITONbanner.gif"><tbody>
+      <tr align="left">
+      <td colspan="2" class="KUMAbanner">
+	  &nbsp;<img src="../img/IINa-Jpn-banner.png">
+	  </td>
+	  </tr>
+      <tr align="left">
+      <td>&nbsp;</td><td>&nbsp;</td>
+	  </tr>
+      <tr align="left">
+      <td class="LABObanner">
+	  &nbsp;<img src="../img/MI-Jpn-banner.png">
+	  </td>
+	  </tr>
+    </tbody></table>
+</td>
+</tr>
+<!-- }Frame Header Banner          -->
+<!--  Frame Header DateEngJpn{     -->
+<tr>
+<td class="DateEngJpn" align="left">
+&nbsp;
+<!-- timestamp start -->
+Modified: 23 Feb, 2021
+<!-- timestamp end -->
+</td>
+<td class="DateEngJpn" align="right">
+    <a href="index-e.shtml"><img src="../img/EngJpn-Eng.png" alt="English"></a>
+    <img src="../img/EngJpn-Jpn.png" alt="Japanese">
+</td>
+</tr>
+<!-- }Frame Header DateEngJpn      -->
+<!--  Frame Header KUMACascadeLink{ -->
+<tr>
+<td colspan="2" class="KUMACascadeLink">
+    <table><tbody>
+      <tr align="left">
+      <td><a href="http://www.kumamoto-u.ac.jp/" TARGET="_blank">
+	  &nbsp;熊本大学&nbsp;
+	  </a>
+	  </td>
+      <td>&gt;</td>
+      <td align="center"><a href="http://www.sci.kumamoto-u.ac.jp/index-j.html" TARGET="_blank">
+	  &nbsp;理学部・理学科&nbsp;
+	  </a>
+	  &nbsp;
+	  &gt;
+	  &nbsp;
+	  <a href="http://www.sci.kumamoto-u.ac.jp/physics/index-j.html" TARGET="_blank">
+	  &nbsp;物理科学&nbsp;
+	  </a>
+	  <br>
+	  <a href="http://www.iina.kumamoto-u.ac.jp" TARGET="_blank">
+	  &nbsp;&nbsp;&nbsp;
+      産業ナノマテリアル研究所
+	  &nbsp;&nbsp;&nbsp;
+	  </a>
+	  </td>
+      <td>&gt;</td>
+      <td>
+	  <a href="http://phys.iina.kumamoto-u.ac.jp" TARGET="_blank">
+	  &nbsp;&nbsp;&nbsp;
+      材料インフォマティクス
+	  &nbsp;&nbsp;&nbsp;
+	  </a>
+	  </td>
+      <td>&gt;</td>
+      <td>
+	  <a href="http://phys.iina.kumamoto-u.ac.jp/reds/index.html" TARGET="_blank">
+	  &nbsp;&nbsp;&nbsp;
+      赤井研究室
+	  &nbsp;&nbsp;&nbsp;
+	  </a>
+	  </td>
+      <td>&gt;</td>
+      <td><font color="#000000">
+	  &nbsp;<b><u>論文一覧</u></b>&nbsp;
+	  </font>
+	  </td>
+	  </tr>
+    </tbody></table>
+</td>
+</tr>
+<!-- }Frame Header KUMACascadeLink  -->
+
+<!-- ///////////////////////////// -->
+<!-- // Frame Contents /////////// -->
+<!-- ///////////////////////////// -->
+<!--  Frame Contents{              -->
+<tr>
+<!-- //////////////////////////////// -->
+<!-- // Frame Contents ColLeftMenu // -->
+<!-- //////////////////////////////// -->
+<!--  Frame Contents ColLeftMenu{  -->
+<td class="ColLeftMenu">
+<!--  Frame Contents ColLeftMenu MenuList{  -->
+    <table class="MenuList"><tbody>
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../index.html">&nbsp;ホーム&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../news/index.shtml">&nbsp;ニュース一覧&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../members/index.html">&nbsp;メンバー&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../activities/index.html">&nbsp;研究活動&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBulletSelected"></td>
+      <td class="MenuListItemSelected">
+	  <a href="../papers/index.shtml">&nbsp;論文一覧&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!-- //////////////////////////////////////// -->
+<!-- // Frame Contents ColLeftMenu Submenu // -->
+<!-- //////////////////////////////////////// -->
+<!--  Frame Contents ColLeftMenu SubMenuListItem{  -->
+      <tr class="SubMenuList">
+      <td class="SubMenuListBullet"></td>
+      <td class="SubMenuListItemYear">
+	  <a href="#2026">&nbsp;2026&nbsp;</a>,
+	  <a href="#2025">&nbsp;2025&nbsp;</a>,
+	  <a href="#2024">&nbsp;2024&nbsp;</a>,
+	  <a href="#2023">&nbsp;2023&nbsp;</a>,
+	  <a href="#2022">&nbsp;2022&nbsp;</a>,
+	  <a href="#2021">&nbsp;2021&nbsp;</a>,
+	  <a href="#2020">&nbsp;2020&nbsp;</a>,
+	  <a href="#2019">&nbsp;2019&nbsp;</a>,
+	  <a href="#2018">&nbsp;2018&nbsp;</a>,
+	  <a href="#2017">&nbsp;2017&nbsp;</a>,
+	  <a href="#2016">&nbsp;2016&nbsp;</a>,
+	  <a href="#2015">&nbsp;2015&nbsp;</a>,
+	  <a href="#2014">&nbsp;2014&nbsp;</a>,
+	  <a href="#2013">&nbsp;2013&nbsp;</a>,
+	  <a href="#2012">&nbsp;2012&nbsp;</a>,
+	  <a href="#2011">&nbsp;2011&nbsp;</a>,
+	  <a href="#2010">&nbsp;2010&nbsp;</a>,
+	  <a href="#2009">&nbsp;2009&nbsp;</a>,
+	  <a href="#2008">&nbsp;2008&nbsp;</a>,
+	  <a href="#2007">&nbsp;2007&nbsp;</a>,
+	  <a href="#2006">&nbsp;2006&nbsp;</a>,
+	  <a href="#2005">&nbsp;2005&nbsp;</a>,
+	  <a href="#2004">&nbsp;2004&nbsp;</a>,
+	  <a href="#2003">&nbsp;2003&nbsp;</a>,
+	  <a href="#2002">&nbsp;2002&nbsp;</a>,
+	  <a href="#2001">&nbsp;2001&nbsp;</a>,
+	  <a href="#2000">&nbsp;2000&nbsp;</a>,
+	  <a href="#1999">&nbsp;1999&nbsp;</a>,
+	  <a href="#1998">&nbsp;1998&nbsp;</a>,
+	  <a href="#1997">&nbsp;1997&nbsp;</a>,
+	  <a href="#1996">&nbsp;1996&nbsp;</a>,
+	  <a href="#1995">&nbsp;1995&nbsp;</a>,
+	  <a href="#1994">&nbsp;1994&nbsp;</a>,
+	  <a href="#1993">&nbsp;1993&nbsp;</a>,
+	  <a href="#1992">&nbsp;1992&nbsp;</a>,
+	  <a href="#1991">&nbsp;1991&nbsp;</a>,
+	  <a href="#1990">&nbsp;1990&nbsp;</a>,
+	  <a href="#1989">&nbsp;1989&nbsp;</a>,
+	  <a href="#1988">&nbsp;1988&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu SubMenuListItem   -->
+<!-- //////////////////////////////////////////// -->
+<!-- // Frame Contents ColLeftMenu Submenu End // -->
+<!-- //////////////////////////////////////////// -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../gakkai/index.shtml">&nbsp;学会・研究会&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../ourlab/index.html">&nbsp;研究室紹介&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../album/index.html">&nbsp;アルバム&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+    </tbody></table>
+<!-- }Frame Contents ColLeftMenu MenuList  -->
+    <hr>
+    お問合せは<br>
+    &nbsp;&nbsp;&nbsp;赤井一郎&nbsp;&nbsp;<br>
+    &nbsp;&nbsp;&nbsp;(<img src="../img/E-mail-iakai.png" alt="E-mail" align="center">)<br>
+    まで。
+    </td>
+<!-- }Frame Contents ColLeftMenu   -->
+<!-- ///////////////////////////////// -->
+<!-- // Frame Contents ColRightBody // -->
+<!-- ///////////////////////////////// -->
+<!--  Frame Contents ColRightBody  -->
+<td class="ColRightBody">
+    <p class="ChapterTitle" id="top">
+    &nbsp;論文一覧
+    </p>
+<!--#include file="papers2026.html" -->
+<!--#include file="papers2025.html" -->
+<!--#include file="papers2024.html" -->
+<!--#include file="papers2023.html" -->
+<!--#include file="papers2022.html" -->
+<!--#include file="papers2021.html" -->
+<!--#include file="papers2020.html" -->
+<!--#include file="papers2019.html" -->
+<!--#include file="papers2018.html" -->
+<!--#include file="papers2017.html" -->
+<!--#include file="papers2016.html" -->
+<!--#include file="papers2015.html" -->
+<!--#include file="papers2014.html" -->
+<!--#include file="papers2013.html" -->
+<!--#include file="papers2012.html" -->
+<!--#include file="papers2011.html" -->
+<!--#include file="papers2010.html" -->
+<!--#include file="papers2009.html" -->
+<!--#include file="papers2008.html" -->
+<!--#include file="papers2007.html" -->
+<!--#include file="papers2006.html" -->
+<!--#include file="papers2005.html" -->
+<!--#include file="papers2004.html" -->
+<!--#include file="papers2003.html" -->
+<!--#include file="papers2002.html" -->
+<!--#include file="papers2001.html" -->
+<!--#include file="papers2000.html" -->
+<!--#include file="papers1999.html" -->
+<!--#include file="papers1998.html" -->
+<!--#include file="papers1997.html" -->
+<!--#include file="papers1996.html" -->
+<!--#include file="papers1995.html" -->
+<!--#include file="papers1994.html" -->
+<!--#include file="papers1993.html" -->
+<!--#include file="papers1992.html" -->
+<!--#include file="papers1991.html" -->
+<!--#include file="papers1990.html" -->
+<!--#include file="papers1989.html" -->
+<!--#include file="papers1988.html" -->
+<!-- ///////////////////////////////// -->
+<!-- // Papers List End             // -->
+<!-- ///////////////////////////////// -->
+</td>
+<!-- }Frame Contents ColRightBody  -->
+</tr>
+<!-- }Frame Contents               -->
+
+<!-- ///////////////////////////// -->
+<!-- // Frame Footer ///////////// -->
+<!-- ///////////////////////////// -->
+<!--  Frame Footer Address{        -->
+<tr>
+<td colspan="2" class="Address">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    熊本大学 産業ナノマテリアル研究所 材料インフォマティクス
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    〒860-8555　熊本市中央区黒髪2-39-1
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    E-mail&nbsp;:&nbsp;
+    <img src="../img/E-mail-iakai.png" alt="E-mail" align="center">
+</td>
+</tr>
+<!-- }Frame Footer Address         -->
+<!--  Frame Footer Copyright{      -->
+<tr>
+<td colspan="2" class="Copyright">
+    All Rights Reserved, Copyright (c) 2021-,<br>
+    Materials Informatics,<br>
+    Institute of Industrial Nanomaterials,
+    Kumamoto University
+</td>
+</tr>
+<!-- }Frame Footer Copyright       -->
+</tbody></table>
+<!-- }Frame Main                   -->
+</body>
+</html>

@@ -1,0 +1,509 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN">
+<html>
+<!-- HEAD ////////////////////// -->
+<head>
+<title>熊本大学 産業ナノマテリアル研究所 材料インフォマティクス</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<link rel="stylesheet" type="text/css" href="../css/phys-ipps.css">
+
+</head>
+
+<!--  Body{                        -->
+<body>
+<!--  Frame Main{                  -->
+<table class="FrameMain"><tbody>
+
+<!-- ///////////////////////////// -->
+<!-- // Frame Header ///////////// -->
+<!-- ///////////////////////////// -->
+<!--  Frame Header Banner{         -->
+<tr>
+<td colspan="2">
+    <table class="FrameHeaderBanner" background="../img/EXCITONbanner.gif"><tbody>
+      <tr align="left">
+      <td colspan="2" class="KUMAbanner">
+	  &nbsp;<img src="../img/IINa-Jpn-banner.png">
+	  </td>
+	  </tr>
+      <tr align="left">
+      <td>&nbsp;</td><td>&nbsp;</td>
+	  </tr>
+      <tr align="left">
+      <td class="LABObanner">
+	  &nbsp;<img src="../img/MI-Jpn-banner.png">
+	  </td>
+	  </tr>
+    </tbody></table>
+</td>
+</tr>
+<!-- }Frame Header Banner          -->
+<!--  Frame Header DateEngJpn{     -->
+<tr>
+<td class="DateEngJpn" align="left">
+&nbsp;
+<!-- timestamp start -->
+Modified: 23 Feb, 2021
+<!-- timestamp end -->
+</td>
+<td class="DateEngJpn" align="right">
+    <img src="../img/EngJpn-Jpn.png" alt="Japanese">
+</td>
+</tr>
+<!-- }Frame Header DateEngJpn      -->
+<!--  Frame Header KUMACascadeLink{ -->
+<tr>
+<td colspan="2" class="KUMACascadeLink">
+    <table><tbody>
+      <tr align="left">
+      <td><a href="http://www.kumamoto-u.ac.jp/" TARGET="_blank">
+	  &nbsp;熊本大学&nbsp;
+	  </a>
+	  </td>
+      <td>&gt;</td>
+      <td align="center"><a href="http://www.sci.kumamoto-u.ac.jp/index-j.html" TARGET="_blank">
+	  &nbsp;理学部・理学科&nbsp;
+	  </a>
+	  &nbsp;
+	  &gt;
+	  &nbsp;
+	  <a href="http://www.sci.kumamoto-u.ac.jp/physics/index-j.html" TARGET="_blank">
+	  &nbsp;物理科学&nbsp;
+	  </a>
+	  <br>
+	  <a href="http://www.iina.kumamoto-u.ac.jp" TARGET="_blank">
+	  &nbsp;&nbsp;&nbsp;
+      産業ナノマテリアル研究所
+	  &nbsp;&nbsp;&nbsp;
+	  </a>
+	  </td>
+      <td>&gt;</td>
+      <td>
+	  <a href="http://phys.iina.kumamoto-u.ac.jp" TARGET="_blank">
+	  &nbsp;&nbsp;&nbsp;
+      材料インフォマティクス
+	  &nbsp;&nbsp;&nbsp;
+	  </a>
+	  </td>
+      <td>&gt;</td>
+      <td>
+	  <a href="http://phys.iina.kumamoto-u.ac.jp/reds/index.html" TARGET="_blank">
+	  &nbsp;&nbsp;&nbsp;
+      赤井研究室
+	  &nbsp;&nbsp;&nbsp;
+	  </a>
+	  </td>
+      <td>&gt;</td>
+      <td><font color="#000000">
+	  &nbsp;<b><u>学会・研究会</u></b>&nbsp;
+	  </font>
+	  </td>
+	  </tr>
+    </tbody></table>
+</td>
+</tr>
+<!-- }Frame Header KUMACascadeLink  -->
+
+<!-- ///////////////////////////// -->
+<!-- // Frame Contents /////////// -->
+<!-- ///////////////////////////// -->
+<!--  Frame Contents{              -->
+<tr>
+<!-- //////////////////////////////// -->
+<!-- // Frame Contents ColLeftMenu // -->
+<!-- //////////////////////////////// -->
+<!--  Frame Contents ColLeftMenu{  -->
+<td class="ColLeftMenu">
+<!--  Frame Contents ColLeftMenu MenuList{  -->
+    <table class="MenuList"><tbody>
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../index.html">&nbsp;ホーム&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../news/index.shtml">&nbsp;ニュース一覧&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../members/index.html">&nbsp;メンバー&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../activities/index.html">&nbsp;研究活動&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../papers/index.shtml">&nbsp;論文一覧&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBulletSelected"></td>
+      <td class="MenuListItemSelected">
+	  <a href="../gakkai/index.shtml">&nbsp;学会・研究会&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!-- //////////////////////////////////////// -->
+<!-- // Frame Contents ColLeftMenu Submenu // -->
+<!-- //////////////////////////////////////// -->
+<!--  Frame Contents ColLeftMenu SubMenuListItem{  -->
+      <tr class="SubMenuList">
+      <td class="SubMenuListBullet"></td>
+      <td class="SubMenuListItemYear">
+	  <a href="#2027">&nbsp;2027&nbsp;</a>,
+	  <a href="#2026">&nbsp;2026&nbsp;</a>,
+	  <a href="#2025">&nbsp;2025&nbsp;</a>,
+	  <a href="#2024">&nbsp;2024&nbsp;</a>,
+	  <a href="#2023">&nbsp;2023&nbsp;</a>,
+	  <a href="#2022">&nbsp;2022&nbsp;</a>,
+	  <a href="#2021">&nbsp;2021&nbsp;</a>,
+	  <a href="#2020">&nbsp;2020&nbsp;</a>,
+	  <a href="#2019">&nbsp;2019&nbsp;</a>,
+	  <a href="#2018">&nbsp;2018&nbsp;</a>,
+	  <a href="#2017">&nbsp;2017&nbsp;</a>,
+	  <a href="#2016">&nbsp;2016&nbsp;</a>,
+	  <a href="#2015">&nbsp;2015&nbsp;</a>,
+	  <a href="#2014">&nbsp;2014&nbsp;</a>,
+	  <a href="#2013">&nbsp;2013&nbsp;</a>,
+	  <a href="#2012">&nbsp;2012&nbsp;</a>,
+	  <a href="#2011">&nbsp;2011&nbsp;</a>,
+	  <a href="#2010">&nbsp;2010&nbsp;</a>,
+	  <a href="#2009">&nbsp;2009&nbsp;</a>,
+	  <a href="#2008">&nbsp;2008&nbsp;</a>,
+	  <a href="#2007">&nbsp;2007&nbsp;</a>,
+	  <a href="#2006">&nbsp;2006&nbsp;</a>,
+	  <a href="#2005">&nbsp;2005&nbsp;</a>,
+	  <a href="#2004">&nbsp;2004&nbsp;</a>,
+	  <a href="#2003">&nbsp;2003&nbsp;</a>,
+	  <a href="#2002">&nbsp;2002&nbsp;</a>,
+	  <a href="#2001">&nbsp;2001&nbsp;</a>,
+	  <a href="#2000">&nbsp;2000&nbsp;</a>,
+	  <a href="#1999">&nbsp;1999&nbsp;</a>,
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu SubMenuListItem   -->
+<!-- //////////////////////////////////////////// -->
+<!-- // Frame Contents ColLeftMenu Submenu End // -->
+<!-- //////////////////////////////////////////// -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../ourlab/index.html">&nbsp;研究室紹介&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+<!--  Frame Contents ColLeftMenu MenuListItem{  -->
+      <tr class="MenuList">
+      <td class="MenuListBullet"></td>
+      <td class="MenuListItem">
+	  <a href="../album/index.html">&nbsp;アルバム&nbsp;</a>
+	  </td>
+	  </tr>
+<!-- }Frame Contents ColLeftMenu MenuListItem   -->
+    </tbody></table>
+<!-- }Frame Contents ColLeftMenu MenuList  -->
+    <hr>
+    お問合せは<br>
+    &nbsp;&nbsp;&nbsp;赤井一郎&nbsp;&nbsp;<br>
+    &nbsp;&nbsp;&nbsp;(<img src="../img/E-mail-iakai.png" alt="E-mail" align="center">)<br>
+    まで。
+    </td>
+<!-- }Frame Contents ColLeftMenu   -->
+<!-- ///////////////////////////////// -->
+<!-- // Frame Contents ColRightBody // -->
+<!-- ///////////////////////////////// -->
+<!--  Frame Contents ColRightBody  -->
+<td class="ColRightBody">
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2027            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2027">
+    &nbsp;2027
+    </p> 
+<!--#include file="gakkai2027.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2026            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2026">
+    &nbsp;2026
+    </p> 
+<!--#include file="gakkai2026.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2025            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2025">
+    &nbsp;2025
+    </p> 
+<!--#include file="gakkai2025.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2024            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2024">
+    &nbsp;2024
+    </p> 
+<!--#include file="gakkai2024.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2023            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2023">
+    &nbsp;2023
+    </p> 
+<!--#include file="gakkai2023.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2022            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2022">
+    &nbsp;2022
+    </p> 
+<!--#include file="gakkai2022.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2021            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2021">
+    &nbsp;2021
+    </p> 
+<!--#include file="gakkai2021.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2020            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2020">
+    &nbsp;2020
+    </p> 
+<!--#include file="gakkai2020.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2019            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2019">
+    &nbsp;2019
+    </p> 
+<!--#include file="gakkai2019.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2018            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2018">
+    &nbsp;2018
+    </p> 
+<!--#include file="gakkai2018.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2017            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2017">
+    &nbsp;2017
+    </p> 
+<!--#include file="gakkai2017.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2016            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2016">
+    &nbsp;2016
+    </p> 
+<!--#include file="gakkai2016.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2015            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2015">
+    &nbsp;2015
+    </p> 
+<!--#include file="gakkai2015.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2014            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2014">
+    &nbsp;2014
+    </p> 
+<!--#include file="gakkai2014.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2013            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2013">
+    &nbsp;2013
+    </p>
+<!--#include file="gakkai2013.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2012            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2012">
+    &nbsp;2012
+    </p>
+<!--#include file="gakkai2012.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2011            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2011">
+    &nbsp;2011
+    </p>
+<!--#include file="gakkai2011.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2010            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2010">
+    &nbsp;2010
+    </p>
+<!--#include file="gakkai2010.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2009            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2009">
+    &nbsp;2009
+    </p>
+<!--#include file="gakkai2009.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2008            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2008">
+    &nbsp;2008
+    </p>
+<!--#include file="gakkai2008.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2007            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2007">
+    &nbsp;2007
+    </p>
+<!--#include file="gakkai2007.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2006            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2006">
+    &nbsp;2006
+    </p>
+<!--#include file="gakkai2006.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2005            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2005">
+    &nbsp;2005
+    </p>
+<!--#include file="gakkai2005.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2004            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2004">
+    &nbsp;2004
+    </p>
+<!--#include file="gakkai2004.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2003            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2003">
+    &nbsp;2003
+    </p>
+<!--#include file="gakkai2003.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2002            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2002">
+    &nbsp;2002
+    </p>
+<!--#include file="gakkai2002.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2001            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2001">
+    &nbsp;2001
+    </p>
+<!--#include file="gakkai2001.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 2000            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="2000">
+    &nbsp;2000
+    </p>
+<!--#include file="gakkai2000.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List 1999            // -->
+<!-- ///////////////////////////////// -->
+    <p class="ChapterTitle" id="1999">
+    &nbsp;1999
+    </p>
+<!--#include file="gakkai1999.html" -->
+
+<!-- ///////////////////////////////// -->
+<!-- // Gakkai List End             // -->
+<!-- ///////////////////////////////// -->
+</td>
+<!-- }Frame Contents ColRightBody  -->
+</tr>
+<!-- }Frame Contents               -->
+
+<!-- ///////////////////////////// -->
+<!-- // Frame Footer ///////////// -->
+<!-- ///////////////////////////// -->
+<!--  Frame Footer Address{        -->
+<tr>
+<td colspan="2" class="Address">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    熊本大学 産業ナノマテリアル研究所 材料インフォマティクス
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    〒860-8555　熊本市中央区黒髪2-39-1
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    E-mail&nbsp;:&nbsp;
+    <img src="../img/E-mail-iakai.png" alt="E-mail" align="center">
+</td>
+</tr>
+<!-- }Frame Footer Address         -->
+<!--  Frame Footer Copyright{      -->
+<tr>
+<td colspan="2" class="Copyright">
+    All Rights Reserved, Copyright (c) 2021-,<br>
+    Materials Informatics,<br>
+    Institute of Industrial Nanomaterials,
+    Kumamoto University
+</td>
+</tr>
+<!-- }Frame Footer Copyright       -->
+</tbody></table>
+<!-- }Frame Main                   -->
+</body>
+</html>

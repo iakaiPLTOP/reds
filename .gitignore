@@ -1,0 +1,12 @@
+# Local backup: all unreferenced originals, including old page copies and
+# design/editing files. Keep on the local PC; do not publish them.
+archive_original/
+# Generated locally (GitHub Actions always rebuilds).
+dist/
+build_report.json
+MIGRATION_REPORT.md
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
